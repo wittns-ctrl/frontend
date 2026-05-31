@@ -1,6 +1,8 @@
 .env
+.env / backend/.env
 node_modules
 dist
 dist-ssr
 *.local
 .DS_Store
+backend/
